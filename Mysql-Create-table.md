@@ -10,3 +10,17 @@ CREATE TABLE `inventory_middleware` (
   `MAINTAINANCE_STATUS` int(100) DEFAULT '0',
   `MODIFICATION_TIME` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
+
+
+
+
+user_info | CREATE TABLE `user_info` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `username` varchar(250) DEFAULT NULL,
+  `password` varchar(250) DEFAULT NULL,
+  `fullname` varchar(250) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `username` (`username`),
+  UNIQUE KEY `fullname` (`fullname`),
+  KEY `ix_user_info_id` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=latin1
